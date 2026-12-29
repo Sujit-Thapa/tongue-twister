@@ -16,3 +16,5 @@ Progress is saved in your browser's local storage. The finger guide assumes a QW
 ## Play online
 
 https://tongue-twister-rose.vercel.app
+
+Every push to `main` deploys to this address automatically through Vercel.
